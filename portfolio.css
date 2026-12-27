@@ -1,0 +1,90 @@
+:root {
+     --primary:#4caf50;
+     --bg-dark:#0f0f1a;
+     --bg-card:#1a1a2e;
+     --text:#e0e0e0;
+     --redius:12px;
+     --transition: all 0.3s ease;
+     --spacing: 20px;
+}
+.nav-link {
+    color: var(--text);
+    text-decoration: none;
+    transition: var(--transition);
+
+}
+.nav-link:hover {
+color: var(--primary);
+
+}
+.nav-link::after {
+    content: "";
+    display: block;
+    height: 2px;
+background:var(--praimary);
+transform:scaleX(0);
+transition:transform 0.3s;
+}
+.nav-link:hover::after {
+    transform: scaleX(1);
+}
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.hero h1,
+#hero-section h1{
+animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+.hero h2,
+.hero p,
+#hero-section h2,
+#hero-section p {
+    animation: fadeInUp 0.8s ease-out 0.5s both;
+}
+.skill-card {
+background: var(--bg-card);
+    color: var(--text);
+    padding: var(--spacing);
+    border-radius: var(--radius);
+    transition: var(--transition);
+}
+
+.skill-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(76, 175, 80, 0.5);
+}
+.project-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius);
+}
+
+.project-overlay {
+    opacity: 0;
+    transition: opacity 0.4s;
+}
+
+.project-card:hover .project-overlay {
+    opacity: 1;
+}
+.skills-section,
+#skills-section {
+    animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+
+.projects-section,
+#projects-section {
+    animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
+.contact-section,
+#contact-section {
+    animation: fadeInUp 0.8s ease-out 0.6s both;
+}
